@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stashlight",
+  "version": "${version}",
+  "name": "Stashlight",
+  "description": "Search every chest you've opened and see it through walls.",
+  "authors": ["VexTheIV"],
+  "contact": { "homepage": "https://github.com/Vextheiv/Stashlight", "sources": "https://github.com/Vextheiv/Stashlight" },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "environment": "client",
+  "entrypoints": { "client": ["com.vextheiv.stashlight.StashlightMod"], "modmenu": ["com.vextheiv.stashlight.ModMenuEntry"] },
+  "mixins": ["stashlight.mixins.json"],
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.5",
+    "fabricloader": ">=0.16.10"
+  },
+  "suggests": { "modmenu": "*" }
+}
