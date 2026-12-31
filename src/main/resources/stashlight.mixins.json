@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.vextheiv.stashlight.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "AbstractContainerScreenMixin",
+    "ClientPacketListenerMixin",
+    "ClientTooltipComponentMixin",
+    "EffectsMixin",
+    "InventoryScreenMixin",
+    "ItemDrawMixin",
+    "KeyboardHandlerMixin",
+    "MinecraftMixin",
+    "MultiPlayerGameModeMixin",
+    "PanelDragMixin",
+    "PanelInputMixin",
+    "PanelScrollMixin",
+    "SessionMixin",
+    "SlotHighlightMixin",
+    "SlotIconMixin",
+    "WorldRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
